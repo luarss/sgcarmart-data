@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "scraped_at": "2026-11-30T02:46:59.126079+00:00",
+  "date": "2026-12-01",
+  "scraped_at": "2026-12-01T10:00:25.611990+00:00",
   "site_results": {
     "das_weltauto": {
       "status": "ok",
@@ -28,14 +28,14 @@
     },
     "sim_mee_motors": {
       "status": "ok",
-      "count": 134
+      "count": 129
     },
     "ic_preowned": {
       "status": "ok",
       "count": 14
     }
   },
-  "total_listings": 206,
+  "total_listings": 201,
   "listings": [
     {
       "source": "das_weltauto",
@@ -47,7 +47,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -61,7 +61,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -75,7 +75,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -89,7 +89,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -103,7 +103,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -117,7 +117,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -131,7 +131,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -145,7 +145,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -159,7 +159,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -173,7 +173,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -187,7 +187,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -201,7 +201,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -215,7 +215,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -229,7 +229,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -243,7 +243,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -257,7 +257,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -271,7 +271,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -285,7 +285,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -299,7 +299,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -313,7 +313,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -327,7 +327,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -341,7 +341,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -355,7 +355,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -369,35 +369,49 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
     {
       "source": "eurokars",
-      "title": "BMW iX3 Electric xDrive50 M-Sport Sunroof",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555262/2026-bmw-ix3-used",
-      "price": 353800,
-      "mileage": "400 km",
-      "reg_date": "26/06/2026",
+      "title": "Toyota Vios 1.5A E",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555466/2022-toyota-vios-used",
+      "price": 95800,
+      "mileage": "35,500 km",
+      "reg_date": "29/08/2022",
       "warranty": null,
-      "brand": "BMW",
-      "model": "iX3",
-      "scraped_date": "2026-11-30",
+      "brand": "Toyota",
+      "model": "Vios",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
     {
       "source": "eurokars",
-      "title": "BMW X1 sDrive16i M-Sport",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1545207/2023-bmw-x1-used",
-      "price": 169800,
-      "mileage": "50,500 km",
-      "reg_date": "07/07/2023",
+      "title": "Lexus NX Turbo NX350 F Sport",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555474/2021-lexus-nx-used",
+      "price": 186800,
+      "mileage": "22,500 km",
+      "reg_date": "22/04/2022",
       "warranty": null,
-      "brand": "BMW",
-      "model": "X1",
-      "scraped_date": "2026-11-30",
+      "brand": "Lexus",
+      "model": "NX",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "eurokars",
+      "title": "Porsche Cayenne Coupe 3.0A Tip Panoramic Roof",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555321/2021-porsche-cayenne-used",
+      "price": 275800,
+      "mileage": "33,800 km",
+      "reg_date": "28/04/2021",
+      "warranty": null,
+      "brand": "Porsche",
+      "model": "Cayenne",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -411,21 +425,35 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X2",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
     {
       "source": "eurokars",
-      "title": "Mazda 3 Mild Hybrid 1.5A Executive",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555091/2024-mazda-3-used",
-      "price": 155800,
-      "mileage": "21,300 km",
-      "reg_date": "28/05/2025",
+      "title": "BMW X1 sDrive16i M-Sport",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1545207/2023-bmw-x1-used",
+      "price": 169800,
+      "mileage": "50,500 km",
+      "reg_date": "07/07/2023",
       "warranty": null,
-      "brand": "Mazda",
-      "model": "3",
-      "scraped_date": "2026-11-30",
+      "brand": "BMW",
+      "model": "X1",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "eurokars",
+      "title": "BMW iX3 Electric xDrive50 M-Sport Sunroof",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555262/2026-bmw-ix3-used",
+      "price": 353800,
+      "mileage": "400 km",
+      "reg_date": "26/06/2026",
+      "warranty": null,
+      "brand": "BMW",
+      "model": "iX3",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -439,21 +467,21 @@
       "warranty": null,
       "brand": "Porsche",
       "model": "911",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
     {
       "source": "eurokars",
-      "title": "MG S5 EV Luxury",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1553207/2025-mg-s5-used",
-      "price": 157800,
-      "mileage": "19,500 km",
-      "reg_date": "27/08/2025",
+      "title": "Mazda 3 Mild Hybrid 1.5A Executive",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1555091/2024-mazda-3-used",
+      "price": 155800,
+      "mileage": "21,300 km",
+      "reg_date": "28/05/2025",
       "warranty": null,
-      "brand": "MG",
-      "model": "S5",
-      "scraped_date": "2026-11-30",
+      "brand": "Mazda",
+      "model": "3",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -467,7 +495,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X2",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -481,35 +509,21 @@
       "warranty": null,
       "brand": "Mazda",
       "model": "3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
     {
       "source": "eurokars",
-      "title": "MG HS 1.5A Turbo Panoramic Roof",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1554490/2020-mg-hs-used",
-      "price": 76800,
-      "mileage": "64,000 km",
-      "reg_date": "29/09/2020",
+      "title": "MG S5 EV Luxury",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1553207/2025-mg-s5-used",
+      "price": 157800,
+      "mileage": "19,500 km",
+      "reg_date": "27/08/2025",
       "warranty": null,
       "brand": "MG",
-      "model": "HS",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "eurokars",
-      "title": "Mercedes-Benz E-Class E200 Mild Hybrid Avantgarde",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1554489/2024-mercedes-benz-e200-used",
-      "price": 303800,
-      "mileage": "29,000 km",
-      "reg_date": "14/02/2025",
-      "warranty": null,
-      "brand": "Mercedes-Benz",
-      "model": "E200",
-      "scraped_date": "2026-11-30",
+      "model": "S5",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -523,7 +537,35 @@
       "warranty": null,
       "brand": "Kia",
       "model": "Cerato",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "eurokars",
+      "title": "Mercedes-Benz E-Class E200 Mild Hybrid Avantgarde",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1554489/2024-mercedes-benz-e200-used",
+      "price": 303800,
+      "mileage": "29,000 km",
+      "reg_date": "14/02/2025",
+      "warranty": null,
+      "brand": "Mercedes-Benz",
+      "model": "E200",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "eurokars",
+      "title": "MG HS 1.5A Turbo Panoramic Roof",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1554490/2020-mg-hs-used",
+      "price": 76800,
+      "mileage": "64,000 km",
+      "reg_date": "29/09/2020",
+      "warranty": null,
+      "brand": "MG",
+      "model": "HS",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -537,7 +579,7 @@
       "warranty": null,
       "brand": "Honda",
       "model": "HR-V",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -551,7 +593,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "i5",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -565,7 +607,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "216i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -579,7 +621,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X6",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -593,7 +635,7 @@
       "warranty": null,
       "brand": "Mazda",
       "model": "CX-5",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -607,21 +649,7 @@
       "warranty": null,
       "brand": "MG",
       "model": "IM5",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "eurokars",
-      "title": "ZEEKR 7X Electric Long Range RWD",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1551310/2025-zeekr-7x-used",
-      "price": 236800,
-      "mileage": "14,100 km",
-      "reg_date": "31/10/2025",
-      "warranty": null,
-      "brand": "ZEEKR",
-      "model": "7X",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -635,35 +663,21 @@
       "warranty": null,
       "brand": "BMW",
       "model": "318i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
     {
       "source": "eurokars",
-      "title": "Mazda 6 2.0A",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1553262/2021-mazda-6-used",
-      "price": 95800,
-      "mileage": "85,600 km",
-      "reg_date": "24/11/2021",
+      "title": "ZEEKR 7X Electric Long Range RWD",
+      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1551310/2025-zeekr-7x-used",
+      "price": 236800,
+      "mileage": "14,100 km",
+      "reg_date": "31/10/2025",
       "warranty": null,
-      "brand": "Mazda",
-      "model": "6",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "eurokars",
-      "title": "Mercedes-Benz C-Class C180 Avantgarde",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1550278/2019-mercedes-benz-c180-used",
-      "price": 102800,
-      "mileage": "62,800 km",
-      "reg_date": "07/08/2020",
-      "warranty": null,
-      "brand": "Mercedes-Benz",
-      "model": "C180",
-      "scraped_date": "2026-11-30",
+      "brand": "ZEEKR",
+      "model": "7X",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -677,7 +691,7 @@
       "warranty": null,
       "brand": "MG",
       "model": "IM6",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -691,21 +705,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "iX2",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "eurokars",
-      "title": "BMW iX2 Electric eDrive20 M-Sport",
-      "url": "https://www.eurokarspreowned.com.sg/stock/details/729648-1533247/2024-bmw-ix2-used",
-      "price": 225800,
-      "mileage": "8,000 km",
-      "reg_date": "03/10/2025",
-      "warranty": null,
-      "brand": "BMW",
-      "model": "iX2",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -719,7 +719,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -733,7 +733,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -747,7 +747,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -761,7 +761,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -775,7 +775,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -789,7 +789,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -803,7 +803,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -817,7 +817,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -831,7 +831,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "programme_page",
       "raw": {}
     },
@@ -845,7 +845,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "programme_page",
       "raw": {}
     },
@@ -859,7 +859,7 @@
       "warranty": null,
       "brand": "Audi",
       "model": "A6",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -873,7 +873,7 @@
       "warranty": null,
       "brand": "Audi",
       "model": "Q3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -887,7 +887,7 @@
       "warranty": null,
       "brand": "Audi",
       "model": "Q3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -901,7 +901,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "116i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -915,7 +915,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "118i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -929,7 +929,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "216i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -943,7 +943,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "216i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -957,7 +957,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "216i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -971,7 +971,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "216i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -985,7 +985,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "320i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -999,7 +999,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "420i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1013,7 +1013,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "420i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1027,7 +1027,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "420i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1041,7 +1041,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "520i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1055,7 +1055,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "520i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1069,7 +1069,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "520i",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1083,21 +1083,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "740Li",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2021 BMW iX3",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-289330/2021-bmw-ix3-used",
-      "price": 144800,
-      "mileage": "76,995 km",
-      "reg_date": "29-Oct-2021",
-      "warranty": null,
-      "brand": "BMW",
-      "model": "iX3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1111,7 +1097,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1125,7 +1111,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1139,7 +1125,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1153,7 +1139,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1167,7 +1153,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1181,7 +1167,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1195,7 +1181,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1209,7 +1195,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1223,7 +1209,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X1",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1237,7 +1223,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1251,7 +1237,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1265,7 +1251,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1279,7 +1265,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1293,7 +1279,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1307,7 +1293,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1321,7 +1307,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X3",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1335,21 +1321,7 @@
       "warranty": null,
       "brand": "BMW",
       "model": "X4",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2024 Build Your Dreams ATTO 3 Extended Range",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-289626/2024-build-your-dreams-atto-used",
-      "price": 144800,
-      "mileage": "30,599 km",
-      "reg_date": "28-Dec-2024",
-      "warranty": null,
-      "brand": "Build Your Dreams",
-      "model": "ATTO",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1363,7 +1335,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "ATTO",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1377,7 +1349,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1391,7 +1363,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1405,21 +1377,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2025 Build Your Dreams BYD M6 7-SEATER(ER)",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-288748/2025-build-your-dreams-byd-used",
-      "price": 155800,
-      "mileage": "14,601 km",
-      "reg_date": "17-Jan-2025",
-      "warranty": null,
-      "brand": "Build Your Dreams",
-      "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1433,7 +1391,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1447,21 +1405,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2024 Build Your Dreams BYD ATTO 3 EXTENDED RANGE",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-290226/2024-build-your-dreams-byd-used",
-      "price": 137800,
-      "mileage": "37,244 km",
-      "reg_date": "30-May-2024",
-      "warranty": null,
-      "brand": "Build Your Dreams",
-      "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1475,7 +1419,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1489,7 +1433,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1503,7 +1447,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1517,7 +1461,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1531,7 +1475,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1545,7 +1489,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1559,7 +1503,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "BYD",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1573,7 +1517,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "SEAL",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1587,7 +1531,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "SEAL",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1601,7 +1545,7 @@
       "warranty": null,
       "brand": "Build Your Dreams",
       "model": "Sealion",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1615,7 +1559,7 @@
       "warranty": null,
       "brand": "Cherry",
       "model": "JAECOO6",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1629,7 +1573,21 @@
       "warranty": null,
       "brand": "Honda",
       "model": "CIVIC",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "sim_mee_motors",
+      "title": "2019 Honda CIVIC 1.6",
+      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-299122/2019-honda-civic-used",
+      "price": 60800,
+      "mileage": "96,511 km",
+      "reg_date": "22-Nov-2019",
+      "warranty": null,
+      "brand": "Honda",
+      "model": "CIVIC",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1643,7 +1601,7 @@
       "warranty": null,
       "brand": "Honda",
       "model": "CRV",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1657,7 +1615,7 @@
       "warranty": null,
       "brand": "Honda",
       "model": "FIT",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1671,7 +1629,7 @@
       "warranty": null,
       "brand": "Honda",
       "model": "FREED",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1685,7 +1643,7 @@
       "warranty": null,
       "brand": "Honda",
       "model": "ODYSSEY",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1699,7 +1657,7 @@
       "warranty": null,
       "brand": "Honda",
       "model": "STEPWAGON",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1713,7 +1671,7 @@
       "warranty": null,
       "brand": "Hyundai",
       "model": "AVANTE",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1727,7 +1685,7 @@
       "warranty": null,
       "brand": "Hyundai",
       "model": "IONIQ",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1741,7 +1699,7 @@
       "warranty": null,
       "brand": "Hyundai",
       "model": "TUCSON",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1755,7 +1713,7 @@
       "warranty": null,
       "brand": "Hyundai",
       "model": "TUCSON",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1769,7 +1727,7 @@
       "warranty": null,
       "brand": "Jaguar",
       "model": "F-PACE",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1783,7 +1741,7 @@
       "warranty": null,
       "brand": "Kia",
       "model": "CERATO",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1797,7 +1755,7 @@
       "warranty": null,
       "brand": "Kia",
       "model": "SONET",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1811,7 +1769,7 @@
       "warranty": null,
       "brand": "Kia",
       "model": "SORENTO",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1825,7 +1783,7 @@
       "warranty": null,
       "brand": "Kia",
       "model": "SORENTO",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1839,7 +1797,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "A180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1853,7 +1811,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "A180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1867,7 +1825,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "AMG",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1881,7 +1839,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "C180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1895,35 +1853,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "C180",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2018 Mercedes Benz C180 AVANTGARDE",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-298705/2018-mercedes-benz-c180-used",
-      "price": 74800,
-      "mileage": "79,334 km",
-      "reg_date": "19-Jun-2019",
-      "warranty": null,
-      "brand": "Mercedes Benz",
-      "model": "C180",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2019 Mercedes Benz C200 COUPE",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-298708/2019-mercedes-benz-c200-used",
-      "price": 95800,
-      "mileage": "96,219 km",
-      "reg_date": "25-Sep-2019",
-      "warranty": null,
-      "brand": "Mercedes Benz",
-      "model": "C200",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1937,7 +1867,21 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "C200",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "sim_mee_motors",
+      "title": "2019 Mercedes Benz C200 COUPE",
+      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-298708/2019-mercedes-benz-c200-used",
+      "price": 95800,
+      "mileage": "96,219 km",
+      "reg_date": "25-Sep-2019",
+      "warranty": null,
+      "brand": "Mercedes Benz",
+      "model": "C200",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1951,21 +1895,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "CLA",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2022 Mercedes Benz CLA180 COUPE PROGRESSIVE",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-287605/2022-mercedes-benz-cla180-used",
-      "price": 138800,
-      "mileage": "36,064 km",
-      "reg_date": "30-Aug-2022",
-      "warranty": null,
-      "brand": "Mercedes Benz",
-      "model": "CLA180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1979,7 +1909,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "EQC400",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -1993,21 +1923,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLA180",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2022 Mercedes Benz GLB180 PROGRESSIVE",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-299161/2022-mercedes-benz-glb180-used",
-      "price": 151800,
-      "mileage": "26,808 km",
-      "reg_date": "10-Aug-2022",
-      "warranty": null,
-      "brand": "Mercedes Benz",
-      "model": "GLB180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2021,7 +1937,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLB180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2035,7 +1951,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLB180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2049,7 +1965,21 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLB180",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "sim_mee_motors",
+      "title": "2022 Mercedes Benz GLB180 PROGRESSIVE",
+      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-299161/2022-mercedes-benz-glb180-used",
+      "price": 151800,
+      "mileage": "26,808 km",
+      "reg_date": "10-Aug-2022",
+      "warranty": null,
+      "brand": "Mercedes Benz",
+      "model": "GLB180",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2063,7 +1993,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLC300",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2077,7 +2007,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLC300",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2091,7 +2021,7 @@
       "warranty": null,
       "brand": "Mercedes Benz",
       "model": "GLC300E",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2105,7 +2035,7 @@
       "warranty": null,
       "brand": "Nissan",
       "model": "NOTE",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2119,7 +2049,7 @@
       "warranty": null,
       "brand": "Nissan",
       "model": "QASHQAI",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2133,7 +2063,7 @@
       "warranty": null,
       "brand": "Peugeot",
       "model": "2008",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2147,7 +2077,7 @@
       "warranty": null,
       "brand": "Peugeot",
       "model": "3008",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2161,7 +2091,7 @@
       "warranty": null,
       "brand": "Peugeot",
       "model": "3008",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2175,7 +2105,7 @@
       "warranty": null,
       "brand": "Peugeot",
       "model": "5008",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2189,7 +2119,7 @@
       "warranty": null,
       "brand": "Peugeot",
       "model": "E-2008GT",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2203,21 +2133,7 @@
       "warranty": null,
       "brand": "Peugeot",
       "model": "PEUGEOT",
-      "scraped_date": "2026-11-30",
-      "listing_type": "listing",
-      "raw": {}
-    },
-    {
-      "source": "sim_mee_motors",
-      "title": "2021 Seat LEON FR1.5 ETSI",
-      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-298717/2021-seat-leon-used",
-      "price": 111800,
-      "mileage": "44,669 km",
-      "reg_date": "17-Mar-2023",
-      "warranty": null,
-      "brand": "Seat",
-      "model": "LEON",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2231,7 +2147,7 @@
       "warranty": null,
       "brand": "\u0160KODA",
       "model": "KODIAQ",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2245,7 +2161,7 @@
       "warranty": null,
       "brand": "\u0160KODA",
       "model": "KODIAQ",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2259,7 +2175,7 @@
       "warranty": null,
       "brand": "\u0160KODA",
       "model": "OCTAVIA",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2273,7 +2189,7 @@
       "warranty": null,
       "brand": "\u0160KODA",
       "model": "OCTAVIA",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2287,7 +2203,7 @@
       "warranty": null,
       "brand": "Subaru",
       "model": "FORESTER",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2301,7 +2217,7 @@
       "warranty": null,
       "brand": "Tesla",
       "model": "MODEL",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2315,7 +2231,7 @@
       "warranty": null,
       "brand": "Tesla",
       "model": "MODEL",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2329,7 +2245,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "C-HR",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2343,7 +2259,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "CAMRY",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2357,7 +2273,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "CAMRY",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2371,7 +2287,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "COROLLA",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2385,7 +2301,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "COROLLA",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2399,7 +2315,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "COROLLA",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2413,7 +2329,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "HARRIER",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2427,7 +2343,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "HARRIER",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2441,7 +2357,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "LEXUS",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2455,7 +2371,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "LEXUS",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2469,7 +2385,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "LEXUS",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2483,7 +2399,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "LEXUS",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2497,7 +2413,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "RAIZE",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2511,7 +2427,7 @@
       "warranty": null,
       "brand": "Toyota",
       "model": "RAV4",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2525,7 +2441,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "GOLF",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2539,7 +2455,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "GOLF",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2553,7 +2469,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "GOLF",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2567,7 +2483,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "GOLF",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2581,7 +2497,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "GOLF",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2595,7 +2511,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "SHARAN",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2609,7 +2525,21 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "SHARAN",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
+      "listing_type": "listing",
+      "raw": {}
+    },
+    {
+      "source": "sim_mee_motors",
+      "title": "2022 Volkswagen T-CROSS R-LINE",
+      "url": "https://autoselection.simemotors.com.sg/stock/details/185231-299068/2022-volkswagen-t-cross-used",
+      "price": 102800,
+      "mileage": "24,272 km",
+      "reg_date": "21-Jul-2022",
+      "warranty": null,
+      "brand": "Volkswagen",
+      "model": "T-CROSS",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2623,7 +2553,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "TIGUAN",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2637,7 +2567,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "TIGUAN",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2651,7 +2581,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "TOURAN",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2665,7 +2595,7 @@
       "warranty": null,
       "brand": "Volkswagen",
       "model": "TOURAN",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2679,7 +2609,7 @@
       "warranty": null,
       "brand": "Volvo",
       "model": "EX30",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2693,7 +2623,7 @@
       "warranty": null,
       "brand": "Volvo",
       "model": "V40",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2707,7 +2637,7 @@
       "warranty": null,
       "brand": "Volvo",
       "model": "XC40",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2721,7 +2651,7 @@
       "warranty": null,
       "brand": "Volvo",
       "model": "XC90",
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2735,7 +2665,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2749,7 +2679,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2763,7 +2693,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2777,7 +2707,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2791,7 +2721,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2805,7 +2735,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2819,7 +2749,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2833,7 +2763,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2847,7 +2777,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2861,7 +2791,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2875,7 +2805,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2889,7 +2819,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2903,7 +2833,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     },
@@ -2917,7 +2847,7 @@
       "warranty": null,
       "brand": null,
       "model": null,
-      "scraped_date": "2026-11-30",
+      "scraped_date": "2026-12-01",
       "listing_type": "listing",
       "raw": {}
     }
