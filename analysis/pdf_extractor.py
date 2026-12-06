@@ -7,18 +7,32 @@ from pathlib import Path
 from typing import ClassVar
 
 from dotenv import load_dotenv
-from openai import OpenAI
 from pydantic import ValidationError
+from tollfree import chat, resolve_provider
 
 from analysis.schema import APIUsageStats, SGCarMartPriceListExtraction
 
 load_dotenv(Path(__file__).parent / ".env")
 
 
-def _is_transient_api_error(error_str: str) -> bool:
-    quota_error = "429" in error_str and ("quota" in error_str.lower() or "RESOURCE_EXHAUSTED" in error_str)
-    unavailable_error = "503" in error_str and "UNAVAILABLE" in error_str
-    return quota_error or unavailable_error
+SDK_TIMEOUT_SECONDS = 600
+SDK_MAX_RETRIES = 2
+
+
+def _provider(name: str, api_key: str, models: list[str], base_url: str | None = None):
+    spec = {
+        "name": name,
+        "base_url": base_url,
+        "api_key": api_key,
+        "models": models,
+        "timeout": SDK_TIMEOUT_SECONDS,
+        "max_retries": SDK_MAX_RETRIES,
+    }
+    return resolve_provider(spec, env={})
+
+
+def _complete(provider, messages: list[dict], **params):
+    return chat(messages=messages, providers=[provider], return_result=True, log=print, **params)
 
 
 def _extract_metadata_from_path(pdf_path: Path) -> dict:
@@ -172,8 +186,6 @@ class GeminiPDFExtractor:
         if not self.api_key:
             raise ValueError("GEMINI_API_KEY not found in environment or constructor")
 
-        self.client = OpenAI(api_key=self.api_key, base_url="https://generativelanguage.googleapis.com/v1beta/openai/")
-
     def calculate_cost(self, model: str, input_tokens: int, output_tokens: int) -> APIUsageStats:
         pricing = self.PRICING.get(model, self.PRICING[self.DEFAULT_MODEL])
 
@@ -202,10 +214,10 @@ class GeminiPDFExtractor:
     def create_extraction_prompt(self) -> str:
         return _create_extraction_prompt()
 
-    def _call_api(self, model: str, pdf_base64: str, temperature: float) -> object:
-        return self.client.chat.completions.create(
-            model=model,
-            messages=[
+    def _call_api(self, models: list[str], pdf_base64: str, temperature: float):
+        return _complete(
+            _provider("google", self.api_key, models),
+            [
                 {
                     "role": "user",
                     "content": [
@@ -245,19 +257,13 @@ class GeminiPDFExtractor:
         print("Extracting metadata from file path...")
         metadata_dict = _extract_metadata_from_path(pdf_path)
 
-        current_model = model
-        print(f"Calling Gemini API (model: {current_model})...")
-        try:
-            response = self._call_api(current_model, pdf_base64, temperature)
-        except Exception as e:
-            error_str = str(e)
-            if _is_transient_api_error(error_str) and fallback_model != current_model:
-                print(f"⚠ Gemini {current_model} unavailable: {error_str[:120]}")
-                print(f"↻ Switching to fallback model: {fallback_model}")
-                current_model = fallback_model
-                response = self._call_api(current_model, pdf_base64, temperature)
-            else:
-                raise
+        models = [model] if fallback_model == model else [model, fallback_model]
+        print(f"Calling Gemini API (model: {model})...")
+        result = self._call_api(models, pdf_base64, temperature)
+        response = result.response
+        current_model = result.model
+        if current_model != model:
+            print(f"↻ Used fallback model: {current_model}")
 
         try:
             print("Parsing response...")
@@ -321,7 +327,6 @@ class DeepSeekPDFExtractor:
         self.api_key = api_key or os.getenv("DEEPSEEK_API_KEY")
         if not self.api_key:
             raise ValueError("DEEPSEEK_API_KEY not found in environment or constructor")
-        self.client = OpenAI(api_key=self.api_key, base_url=self.BASE_URL)
 
     def calculate_cost(self, model: str, input_tokens: int, output_tokens: int) -> APIUsageStats:
         pricing = self.PRICING.get(model, self.PRICING[self.DEFAULT_MODEL])
@@ -405,12 +410,12 @@ PDF TEXT:
 {pdf_text}"""
 
         print(f"Calling DeepSeek API (model: {model})...")
-        response = self.client.chat.completions.create(
-            model=model,
-            messages=[{"role": "user", "content": prompt}],
+        response = _complete(
+            _provider("deepseek", self.api_key, [model], self.BASE_URL),
+            [{"role": "user", "content": prompt}],
             response_format={"type": "json_object"},
             temperature=temperature,
-        )
+        ).response
 
         response_content = response.choices[0].message.content
         if not response_content:
@@ -463,7 +468,6 @@ class MimoPDFExtractor:
         self.api_key = api_key or os.getenv("XIAOMI_API_KEY")
         if not self.api_key:
             raise ValueError("XIAOMI_API_KEY not found in environment or constructor")
-        self.client = OpenAI(api_key=self.api_key, base_url=self.BASE_URL)
 
     def calculate_cost(self, model: str, input_tokens: int, output_tokens: int) -> APIUsageStats:
         pricing = self.PRICING.get(model, self.PRICING[self.DEFAULT_MODEL])
@@ -524,13 +528,13 @@ Schema reference:
             content.append({"type": "image_url", "image_url": {"url": f"data:image/png;base64,{img_b64}"}})
 
         print(f"Calling Mimo API (model: {model})...")
-        response = self.client.chat.completions.create(
-            model=model,
-            messages=[{"role": "user", "content": content}],
+        response = _complete(
+            _provider("mimo", self.api_key, [model], self.BASE_URL),
+            [{"role": "user", "content": content}],
             response_format={"type": "json_object"},
             max_tokens=self.MAX_TOKENS,
             temperature=temperature,
-        )
+        ).response
 
         response_content = response.choices[0].message.content
         if not response_content:
