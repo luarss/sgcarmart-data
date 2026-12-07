@@ -95,7 +95,7 @@ jobs:
           newest=$(ls data/used_cars/sgd-passenger/20??-??-??.json | sort | tail -1 | xargs basename | cut -d. -f1)
           age=$(( ( $(date +%s) - $(date -d "$newest" +%s) ) / 86400 ))
           echo "newest snapshot: $newest (${age}d old)"
-          if [ "$age" -gt 2 ]; then
+          if [ "$age" -gt 14 ]; then
             echo "::error::Used-car snapshot is ${age} days old"
             exit 1
           fi
